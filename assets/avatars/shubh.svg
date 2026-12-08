@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 325" fill="none">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#141824" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#07090f" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="325" fill="url(#bg4)"/>
+  <!-- Hex Tactical Grid -->
+  <polygon points="200,32 294,86 294,194 200,248 106,194 106,86" stroke="#fbbf24" stroke-opacity="0.2" stroke-width="1.5"/>
+  <!-- Hoodie / Tactical Collar -->
+  <path d="M88 325C96 254 134 226 200 226C266 226 304 254 312 325H88Z" fill="#171b26" stroke="#333b52" stroke-width="2"/>
+  <path d="M150 228C162 252 180 264 200 264C220 264 238 252 250 228" stroke="#fbbf24" stroke-width="2.2"/>
+  <!-- Neck -->
+  <rect x="180" y="186" width="40" height="44" rx="14" fill="#c48a68"/>
+  <!-- Head -->
+  <path d="M151 128C151 94 172 78 200 78C228 78 249 94 249 128V155C249 184 226 206 200 206C174 206 151 184 151 155V128Z" fill="#d19774"/>
+  <!-- Clean Tapered Hair -->
+  <path d="M150 124C149 86 173 64 202 64C231 64 252 86 250 124C239 106 222 98 200 98C178 98 160 106 150 124Z" fill="#161922"/>
+  <!-- Sleek Rectangular Glasses -->
+  <rect x="160" y="131" width="32" height="20" rx="5" fill="#0f172a" fill-opacity="0.35" stroke="#fbbf24" stroke-width="2"/>
+  <rect x="208" y="131" width="32" height="20" rx="5" fill="#0f172a" fill-opacity="0.35" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="192" y1="140" x2="208" y2="140" stroke="#fbbf24" stroke-width="2"/>
+  <!-- Eyes -->
+  <circle cx="176" cy="141" r="4" fill="#111827"/>
+  <circle cx="224" cy="141" r="4" fill="#111827"/>
+  <circle cx="177.5" cy="139.5" r="1.4" fill="#fbbf24"/>
+  <circle cx="225.5" cy="139.5" r="1.4" fill="#fbbf24"/>
+  <!-- Analytical Calm Mouth -->
+  <path d="M189 175H211" stroke="#7c472f" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

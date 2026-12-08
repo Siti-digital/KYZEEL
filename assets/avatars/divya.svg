@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 325" fill="none">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3"/>
+      <stop offset="55%" stop-color="#111827" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#07090f" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="jersey2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172033"/>
+      <stop offset="100%" stop-color="#0a0e17"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="325" fill="url(#bg2)"/>
+  <!-- Sniper Reticle HUD -->
+  <circle cx="200" cy="145" r="112" stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1.2"/>
+  <path d="M200 22V48M200 242V268M78 145H104M296 145H322" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Hair Back -->
+  <path d="M138 122C136 172 130 228 142 266H258C270 228 264 172 262 122C258 78 232 58 200 58C168 58 142 78 138 122Z" fill="#131722"/>
+  <!-- Shoulders & Jersey -->
+  <path d="M95 325C102 256 138 228 200 228C262 228 298 256 305 325H95Z" fill="url(#jersey2)" stroke="#26334d" stroke-width="2"/>
+  <path d="M156 232L200 282L244 232" stroke="#38bdf8" stroke-width="2.5"/>
+  <!-- Neck -->
+  <rect x="182" y="188" width="36" height="44" rx="14" fill="#d9a180"/>
+  <!-- Face -->
+  <path d="M154 128C154 94 174 78 200 78C226 78 246 94 246 128V154C246 183 224 204 200 204C176 204 154 183 154 154V128Z" fill="#e2ab8a"/>
+  <!-- Pro Gaming Headset -->
+  <path d="M142 132C142 86 168 56 200 56C232 56 258 86 258 132" stroke="#1e293b" stroke-width="9" stroke-linecap="round"/>
+  <rect x="131" y="122" width="22" height="42" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2"/>
+  <rect x="247" y="122" width="22" height="42" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2.2"/>
+  <path d="M144 158C154 178 172 184 188 184" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Hair Front Bangs -->
+  <path d="M150 122C154 88 176 72 202 72C228 72 246 90 248 122C236 102 218 96 200 98C180 100 162 106 150 122Z" fill="#181e2c"/>
+  <!-- Eyes -->
+  <path d="M169 130L189 132" stroke="#141824" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M231 130L211 132" stroke="#141824" stroke-width="3.2" stroke-linecap="round"/>
+  <ellipse cx="180" cy="141" rx="6" ry="4.5" fill="#0f172a"/>
+  <ellipse cx="220" cy="141" rx="6" ry="4.5" fill="#0f172a"/>
+  <circle cx="181.5" cy="139.5" r="1.6" fill="#38bdf8"/>
+  <circle cx="221.5" cy="139.5" r="1.6" fill="#38bdf8"/>
+  <!-- Poised Smile -->
+  <path d="M190 175C197 179 204 179 211 175" stroke="#8c533c" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

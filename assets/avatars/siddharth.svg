@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 325" fill="none">
+  <defs>
+    <radialGradient id="bg1" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#c8ff32" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#131926" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#07090f" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="jersey1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2234"/>
+      <stop offset="100%" stop-color="#0b0e16"/>
+    </linearGradient>
+    <linearGradient id="rim1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c8ff32"/>
+      <stop offset="100%" stop-color="#4d7c0f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="325" fill="url(#bg1)"/>
+  <!-- Tactical HUD Grid & Rings -->
+  <circle cx="200" cy="145" r="118" stroke="#c8ff32" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="6 6"/>
+  <circle cx="200" cy="145" r="96" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <path d="M24 36H64M24 36V76M376 36H336M376 36V76" stroke="#c8ff32" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Shoulders & Tactical Esports Jersey -->
+  <path d="M88 325C96 254 134 226 200 226C266 226 304 254 312 325H88Z" fill="url(#jersey1)" stroke="#2b354f" stroke-width="2"/>
+  <path d="M148 232L172 288H228L252 232" stroke="#c8ff32" stroke-width="2.5" stroke-opacity="0.85"/>
+  <path d="M180 250L200 264L220 250" stroke="#c8ff32" stroke-width="2" fill="none"/>
+  <!-- Neck -->
+  <rect x="179" y="188" width="42" height="44" rx="14" fill="#c88d6b"/>
+  <path d="M179 204C192 212 208 212 221 204V188H179V204Z" fill="#9e6748" opacity="0.55"/>
+  <!-- Headset around neck -->
+  <path d="M148 228C152 254 176 266 200 266C224 266 248 254 252 228" stroke="#1e293b" stroke-width="12" stroke-linecap="round"/>
+  <rect x="136" y="218" width="22" height="32" rx="8" fill="#0f172a" stroke="#c8ff32" stroke-width="2"/>
+  <rect x="242" y="218" width="22" height="32" rx="8" fill="#0f172a" stroke="#c8ff32" stroke-width="2"/>
+  <!-- Head & Jaw -->
+  <path d="M150 132C150 96 172 78 200 78C228 78 250 96 250 132V156C250 186 226 208 200 208C174 208 150 186 150 156V132Z" fill="#d79b78"/>
+  <!-- Ears -->
+  <rect x="142" y="132" width="12" height="28" rx="6" fill="#c08462"/>
+  <rect x="246" y="132" width="12" height="28" rx="6" fill="#c08462"/>
+  <!-- Styled Hair -->
+  <path d="M147 128C145 92 168 62 204 62C236 62 257 84 253 128C244 108 226 98 200 100C178 102 158 110 147 128Z" fill="#141824"/>
+  <path d="M162 84C185 68 222 70 242 94" stroke="#c8ff32" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  <!-- Eyes & Brows -->
+  <path d="M168 130L188 133" stroke="#141824" stroke-width="4" stroke-linecap="round"/>
+  <path d="M232 130L212 133" stroke="#141824" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="179" cy="142" rx="6" ry="4.5" fill="#111827"/>
+  <ellipse cx="221" cy="142" rx="6" ry="4.5" fill="#111827"/>
+  <circle cx="180.5" cy="140.5" r="1.5" fill="#c8ff32"/>
+  <circle cx="222.5" cy="140.5" r="1.5" fill="#c8ff32"/>
+  <!-- Confident Expression -->
+  <path d="M188 176C196 181 206 181 213 175" stroke="#7c472f" stroke-width="3" stroke-linecap="round"/>
+  <!-- Rim Light -->
+  <path d="M150 128C150 96 172 78 200 78" stroke="url(#rim1)" stroke-width="2.5" stroke-opacity="0.7" stroke-linecap="round"/>
+</svg>

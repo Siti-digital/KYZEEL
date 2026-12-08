@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 325" fill="none">
+  <defs>
+    <radialGradient id="bg5" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#111924" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#07090f" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="325" fill="url(#bg5)"/>
+  <!-- Shield Arcs -->
+  <path d="M120 82C146 56 172 46 200 46C228 46 254 56 280 82" stroke="#34d399" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="200" cy="145" r="106" stroke="#34d399" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="12 6"/>
+  <!-- Jersey -->
+  <path d="M90 325C98 254 134 226 200 226C266 226 302 254 310 325H90Z" fill="#141e29" stroke="#283c4f" stroke-width="2"/>
+  <path d="M164 230L200 278L236 230" stroke="#34d399" stroke-width="2.5"/>
+  <!-- Neck -->
+  <rect x="180" y="186" width="40" height="44" rx="14" fill="#be8464"/>
+  <!-- Head -->
+  <path d="M151 128C151 94 172 78 200 78C228 78 249 94 249 128V155C249 184 226 206 200 206C174 206 151 184 151 155V128Z" fill="#cc9270"/>
+  <!-- In-Ear Monitors -->
+  <rect x="142" y="138" width="12" height="22" rx="6" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+  <rect x="246" y="138" width="12" height="22" rx="6" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+  <path d="M148 160V196M252 160V196" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.8"/>
+  <!-- Wavy Hair -->
+  <path d="M147 126C146 84 171 60 202 60C234 60 255 86 253 126C240 105 218 96 196 99C174 102 158 110 147 126Z" fill="#141820"/>
+  <!-- Eyes & Brows -->
+  <path d="M168 130L188 131" stroke="#141820" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M232 130L212 131" stroke="#141820" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="179" cy="142" rx="5.8" ry="4.4" fill="#0f172a"/>
+  <ellipse cx="221" cy="142" rx="5.8" ry="4.4" fill="#0f172a"/>
+  <circle cx="180.5" cy="140.5" r="1.5" fill="#34d399"/>
+  <circle cx="222.5" cy="140.5" r="1.5" fill="#34d399"/>
+  <!-- Calm Poised Smile -->
+  <path d="M189 175C196 180 205 180 212 175" stroke="#75432d" stroke-width="2.8" stroke-linecap="round"/>
+</svg>
